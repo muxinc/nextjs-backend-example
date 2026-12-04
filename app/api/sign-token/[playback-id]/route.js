@@ -1,4 +1,4 @@
-import Mux from "@mux/mux-node";
+import Mux from "@mux/ts";
 
 // This code assumes the following env vars are defined
 //   process.env.MUX_TOKEN_ID (signing key ID)
